@@ -1,20 +1,28 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Akash Nauhwar - Portfolio
 
-# Run and deploy your AI Studio app
+Responsive portfolio for a Senior Cloud & Data Engineer, built with React, TypeScript, Vite, Motion, and Lucide icons.
 
-This contains everything you need to run your app locally.
+## Run locally
 
-View your app in AI Studio: https://ai.studio/apps/2c95c254-4c4f-4327-8920-9a3ac153cb07
+```powershell
+npm.cmd install
+npm.cmd run dev
+```
 
-## Run Locally
+Open the localhost URL printed by Vite.
 
-**Prerequisites:**  Node.js
+## Contact form activation
 
+The contact modal uses FormSubmit's static-site AJAX endpoint to forward enquiries to `akash.nauhwar@outlook.com`. On the first real submission after deployment, FormSubmit sends a confirmation email to that address. Approve it once to activate forwarding. No API key is stored in the website.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Build
+
+```powershell
+npm.cmd run build
+```
+
+## GitHub Pages
+
+Pushes to `main` automatically build and deploy this site to:
+
+https://anauhwar.github.io/Portfolio/
