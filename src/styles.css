@@ -31,3 +31,5 @@
 @keyframes continuous-grid-parallax{from{background-position:0 0}to{background-position:80px -110px}}
 @media(max-width:760px){.scroll-rail,.ambient-orb{display:none}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important}.scroll-reveal{opacity:1!important;filter:none!important;transform:none!important;clip-path:none!important;transition:none!important}.scroll-atmosphere{display:none!important}}
+.lab-card.coral{background:radial-gradient(circle at 90% 0,rgba(255,133,104,.34),transparent 35%),linear-gradient(140deg,#783a3e,#211a36)}
+.lab-card.amber{background:radial-gradient(circle at 90% 0,rgba(255,193,94,.30),transparent 35%),linear-gradient(140deg,#695019,#142238)}
